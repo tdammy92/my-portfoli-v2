@@ -4,6 +4,9 @@
   "private": true,
   "author": "Taiwo Damilola",
   "type": "commonjs",
+  "engines": {
+    "node": ">=24.0.0"
+  },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.5",
     "axios": "^1.13.0",
