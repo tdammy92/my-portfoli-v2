@@ -1,11 +1,15 @@
-/* * {
-  outline: 1px solid red;
-} */
 @import url("https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;800;900&display=swap");
+@import "tailwindcss";
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --breakpoint-xm: 420px;
+  --breakpoint-xs: 520px;
+  --font-Poppins: "Poppins", ui-sans-serif, system-ui, -apple-system,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --text-xxs: 0.5rem;
+}
 
 .page-title {
   @apply text-lg xs:text-2xl md:text-3xl lg:text-4xl dark:text-white font-semibold text-center;

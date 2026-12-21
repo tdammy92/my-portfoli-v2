@@ -9,7 +9,7 @@ function Project({ project, index }) {
     <div className="mx-5 sm:mx-10 md:mx-0 grid grid-cols-1 md:grid-cols-2 gap-x-12 my-12 md:my-20 items-center">
       <div className="mb-4 md:mb-0">
         <img
-          className="rounded-lg  h-30 w-30 bg-slate-300"
+          className="rounded-lg w-full h-auto bg-slate-300"
           src={project?.projectImage}
           alt={project?.name}
           srcSet=""
