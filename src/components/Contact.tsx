@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import { useState, useRef } from "react";
 import { BiLogoGmail } from "react-icons/bi";
 import {
   BsLinkedin,
@@ -17,7 +17,8 @@ import * as Yup from "yup";
 import { Formik, Form } from "formik";
 import Modal from "./Modal";
 
-const url = process.env.REACT_APP_FORM_URL;
+// const url = process.env.REACT_APP_FORM_URL;
+const url = import.meta.env.VITE_APP_FORM_URL;
 
 const contactSchema = Yup.object().shape({
   name: Yup.string().required().label("Name"),
@@ -35,7 +36,7 @@ function Contact() {
   const className = `text-xl  md:text-2xl text-black  dark:text-white`;
   const classNameSocial = `text-2xl md:text-4xl text-white  hover:scale-125 duration-300  dark:text-black`;
 
-  const FormikRef = useRef(null);
+  const FormikRef = useRef<any | null>(null);
   const [isLoadding, setisLoadding] = useState(false);
   const [showModal, setShowModal] = useState(false);
 
@@ -53,8 +54,7 @@ function Contact() {
       formData.append("Email", email);
       formData.append("Message", message);
 
-
-      const response =await fetch(url,{method:'POST',body:formData});
+      const response = await fetch(url, { method: "POST", body: formData });
 
       if (response.status === 200) {
         setShowModal(true);
@@ -65,8 +65,6 @@ function Contact() {
       setisLoadding(false);
     }
   };
-
-
 
   return (
     <>
@@ -84,9 +82,13 @@ function Contact() {
             <h3 className="page-title">Contact Me</h3>
           </div>
           <div className="w-full mb-14">
-            <h5 className="text-center text-gray-500  font-Poppins dark:text-gray-300">
-              Submit the form below or reachout through my social's
-            </h5>
+            <p className="text-center text-gray-500  font-Poppins dark:text-gray-300">
+              I’m open to new opportunities and collaborations. Whether you're a
+              startup, enterprise, or non-profit, I’d love to bring your idea to
+              life. Feel free to submit a message via the contact form or reach
+              out on social platforms.
+            </p>
+
             <Formik
               innerRef={FormikRef}
               initialValues={initialValue}
@@ -184,7 +186,7 @@ function Contact() {
             </div>
             <div className="grid grid-cols-3 gap-4 md:gap-2 justify-center justify-items-center items-center bg-black p-3 rounded-b-lg md:rounded-r-lg md:rounded-bl-none dark:bg-white">
               <a
-                href="https://tdammy.com.ng/www.linkedin.com/in/taiwo-damilola-56061a91"
+                href="https://tdammy.com.ng/www.linkedin.com/in/damilola-taiwo-56061a91"
                 target="__blank"
               >
                 <BsLinkedin className={classNameSocial} />

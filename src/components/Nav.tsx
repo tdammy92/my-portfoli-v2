@@ -1,4 +1,3 @@
-import React from "react";
 import { BsCloudMoonFill, BsBriefcaseFill } from "react-icons/bs";
 import { FaUserTie } from "react-icons/fa";
 import { LuSunMoon } from "react-icons/lu";
