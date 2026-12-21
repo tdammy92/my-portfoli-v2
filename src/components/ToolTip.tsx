@@ -1,5 +1,3 @@
-import React from "react";
-
 const Tooltip = ({ children, text }) => {
   return (
     <div className="relative group" aria-describedby={text}>

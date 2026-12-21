@@ -1,4 +1,3 @@
-import React from "react";
 import {
   // FaCloudDownloadAlt,
   FaWhatsapp,
@@ -88,7 +87,7 @@ function Hero() {
                   </Tooltip>
                 </div>
               );
-            }
+            },
           )}
         </div>
       </div>
@@ -110,7 +109,7 @@ function Hero() {
                   </Tooltip>
                 </div>
               );
-            }
+            },
           )}
         </div>
       </div>
@@ -132,7 +131,7 @@ function Hero() {
                   </Tooltip>
                 </div>
               );
-            }
+            },
           )}
         </div>
       </div>
@@ -154,7 +153,7 @@ function Hero() {
                   </Tooltip>
                 </div>
               );
-            }
+            },
           )}
         </div>
       </div>

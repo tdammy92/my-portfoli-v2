@@ -1,4 +1,3 @@
-import React from "react";
 import { ProjectType } from "../common/data";
 import { BsBrowserChrome, BsGithub } from "react-icons/bs";
 import { FaDownload } from "react-icons/fa";

@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import { useState, useRef } from "react";
 import { BiLogoGmail } from "react-icons/bi";
 import {
   BsLinkedin,
@@ -35,7 +35,7 @@ function Contact() {
   const className = `text-xl  md:text-2xl text-black  dark:text-white`;
   const classNameSocial = `text-2xl md:text-4xl text-white  hover:scale-125 duration-300  dark:text-black`;
 
-  const FormikRef = useRef(null);
+  const FormikRef = useRef<any | null>(null);
   const [isLoadding, setisLoadding] = useState(false);
   const [showModal, setShowModal] = useState(false);
 

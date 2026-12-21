@@ -1,6 +1,11 @@
-import React from "react";
 // import { PiSealCheckLight } from "react-icons/pi";
-function Modal({ name, handleClose }) {
+function Modal({
+  name,
+  handleClose,
+}: {
+  name: string;
+  handleClose: () => void;
+}) {
   return (
     <div className="fixed inset-0  bg-black bg-opacity-10  backdrop-blur-sm z-50 flex items-center">
       <div className="bg-white rounded-lg md:max-w-md md:mx-auto p-4 fixed inset-x-0 bottom-0 z-50 mb-4 mx-4 md:relative">

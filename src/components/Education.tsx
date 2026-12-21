@@ -1,4 +1,3 @@
-import React from "react";
 import TimeLine from "./Time-line";
 import { education_data } from "../common/data";
 

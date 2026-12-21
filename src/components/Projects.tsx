@@ -1,4 +1,3 @@
-import React from "react";
 import { Project_data } from "common/data";
 import { BsDashLg } from "react-icons/bs";
 import Project from "./Project";
