@@ -120,7 +120,7 @@ function Contact() {
                     />
                     {errors.name && touched.name && (
                       <span className="text-xs text-gray-400 pl-2 pt-1 dark:text-gray-500">
-                        *{errors.name}
+                        *{String(errors.name)}
                       </span>
                     )}
                     <input
@@ -134,7 +134,7 @@ function Contact() {
                     />
                     {errors.email && touched.email && (
                       <span className="text-xs text-gray-400 pl-2 pt-1 dark:text-gray-500">
-                        *{errors.email}
+                        *{String(errors.email)}
                       </span>
                     )}
                     <textarea
@@ -147,7 +147,7 @@ function Contact() {
                     ></textarea>
                     {errors.message && touched.message && (
                       <span className="text-xs text-gray-400 pl-2 pt-1 dark:text-gray-500">
-                        *{errors.message}
+                        *{String(errors.message)}
                       </span>
                     )}
 
