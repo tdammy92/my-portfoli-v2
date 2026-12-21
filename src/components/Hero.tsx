@@ -83,7 +83,7 @@ function Hero() {
                   title={stack?.name}
                 >
                   <Tooltip text={stack?.name}>
-                    <StackIcon className="" stack={stack.name} />
+                    <StackIcon stack={stack.name} />
                   </Tooltip>
                 </div>
               );
@@ -105,7 +105,7 @@ function Hero() {
                   title={stack?.name}
                 >
                   <Tooltip text={stack?.name}>
-                    <StackIcon className="" stack={stack.name} />
+                    <StackIcon stack={stack.name} />
                   </Tooltip>
                 </div>
               );
@@ -127,7 +127,7 @@ function Hero() {
                   title={stack?.name}
                 >
                   <Tooltip text={stack?.name}>
-                    <StackIcon className="" stack={stack.name} />
+                    <StackIcon stack={stack.name} />
                   </Tooltip>
                 </div>
               );
@@ -149,7 +149,7 @@ function Hero() {
                   title={stack?.name}
                 >
                   <Tooltip text={stack?.name}>
-                    <StackIcon className="" stack={stack.name} />
+                    <StackIcon stack={stack.name} />
                   </Tooltip>
                 </div>
               );
