@@ -1,4 +1,4 @@
-import React, { useState, useRef } from "react";
+import { useState, useRef } from "react";
 import { BiLogoGmail } from "react-icons/bi";
 import {
   BsLinkedin,
@@ -17,7 +17,8 @@ import * as Yup from "yup";
 import { Formik, Form } from "formik";
 import Modal from "./Modal";
 
-const url = process.env.REACT_APP_FORM_URL;
+// const url = process.env.REACT_APP_FORM_URL;
+const url = import.meta.env.VITE_APP_FORM_URL;
 
 const contactSchema = Yup.object().shape({
   name: Yup.string().required().label("Name"),
@@ -35,7 +36,7 @@ function Contact() {
   const className = `text-xl  md:text-2xl text-black  dark:text-white`;
   const classNameSocial = `text-2xl md:text-4xl text-white  hover:scale-125 duration-300  dark:text-black`;
 
-  const FormikRef = useRef(null);
+  const FormikRef = useRef<any | null>(null);
   const [isLoadding, setisLoadding] = useState(false);
   const [showModal, setShowModal] = useState(false);
 

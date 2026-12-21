@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import { PiGraduationCapDuotone } from "react-icons/pi";
 import { BsDashLg } from "react-icons/bs";
 import { SlBadge } from "react-icons/sl";
@@ -79,16 +79,3 @@ function About() {
 }
 
 export default About;
-
-// With over three years of dedicated experience in the field of software
-//           development, I have established myself as a proficient and skilled
-//           professional. my journey began with a degree in Computer Science,
-//           which equipped me with a solid foundation in theoretical concepts and
-//           problem-solving skills. As a Mobile Developer/Front-End Developer, I
-//           have adeptly woven technical expertise into crafting innovative and
-//           user-friendly applications. My comprehensive understanding of mobile
-//           platforms and front-end technologies has enabled me to create seamless
-//           user experiences that blend functionality with aesthetics. With a
-//           proven track record of successful projects, I continue to demonstrate
-//           my commitment to delivering high-quality software solutions that cater
-//           to both user needs and industry standards.

@@ -1,4 +1,3 @@
-import React from "react";
 import {
   SiJavascript,
   SiTailwindcss,
@@ -24,7 +23,7 @@ import { BsGithub } from "react-icons/bs";
 import { BiLogoPostgresql } from "react-icons/bi";
 import { TechStack } from "./data";
 
-function StackIcon({ stack, color }) {
+function StackIcon({ stack, color }: { stack: any; color?: string }) {
   const className = `text-3xl md:text-4xl text-black dark:text-white`;
 
   switch (stack) {

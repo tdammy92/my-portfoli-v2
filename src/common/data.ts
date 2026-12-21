@@ -1,14 +1,22 @@
-import IHDM_Image from "assets/images/Ihdm_image.png";
-import IGPCM_Image from "assets/images/igpcm_image.png";
-// import SimplifyBlog_Image from "assets/images/simplifyBlog_image.png";
-import Goboomit_Image from "assets/images/Goboomit.png";
-import SimpuGo_Banner from "assets/images/simpuBanner.png";
-import Luupli_Banner from "assets/images/Luupli_banner.png";
-import Monie_Image from "assets/images/Monie_image.png";
-import DailyTask_Image from "assets/images/Dailytask_image.png";
-import Dhac_Image from "assets/images/Dhac_Banner.png";
+import IHDM_Image from "@/assets/images/Ihdm_image.png";
+import IGPCM_Image from "@/assets/images/igpcm_image.png";
+import Goboomit_Image from "@/assets/images/Goboomit.png";
+import SimpuGo_Banner from "@/assets/images/simpuBanner.png";
+import Luupli_Banner from "@/assets/images/Luupli_banner.png";
+import Monie_Image from "@/assets/images/Monie_image.png";
+import DailyTask_Image from "@/assets/images/Dailytask_image.png";
+import Dhac_Image from "@/assets/images/Dhac_Banner.png";
 
 export const experience_data = [
+  {
+    title: "Senior Mobile Engineer",
+    description:
+      "Building and maintaining mobile applications using, ensuring high performance and responsiveness to requests from the front-end. Collaborating with cross-functional teams to define, design, and ship new features. Troubleshooting and debugging to optimize performance.",
+    company: "DigitvantPay",
+    location: "Lekki Lagos",
+    from: "Jun,2026",
+    to: "Present",
+  },
   {
     title: "Lead  Mobile Engineer",
     description:
@@ -16,7 +24,7 @@ export const experience_data = [
     company: "Luupli",
     location: "London, UK",
     from: "Jan,2024",
-    to: "Present",
+    to: "Dec, 2026",
   },
   {
     title: "Senior Mobile Engineer (Part time)",
